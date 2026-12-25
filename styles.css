@@ -608,9 +608,14 @@ p:last-child {
   grid-template-columns: 1fr;
 }
 
+.exercise-stage[hidden],
+.exercise-reset[hidden] {
+  display: none !important;
+}
+
 .exercise-option {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   gap: 0.9rem;
   width: 100%;
   text-align: left;
@@ -619,16 +624,30 @@ p:last-child {
   line-height: 1.5;
   color: var(--ink);
   background-color: var(--bg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--border-strong);
   border-radius: 2px;
   padding: 1rem 1.2rem;
   cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
+}
+
+.exercise-option::after {
+  content: "\2192";
+  margin-left: auto;
+  color: var(--terracotta);
+  opacity: 0.55;
+  transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .exercise-option:hover {
   border-color: var(--forest);
   background-color: #fff;
+  transform: translateY(-1px);
+}
+
+.exercise-option:hover::after {
+  opacity: 1;
+  transform: translateX(3px);
 }
 
 .exercise-option strong {
