@@ -55,6 +55,7 @@
           <li><a href="#om">Om oss</a></li>
           <li><a href="#tjanster">Våra tjänster</a></li>
           <li><a href="#arbetssatt">Arbetssätt</a></li>
+          <li><a href="#prova-pa">Prova på</a></li>
           <li><a href="#samarbete">Samarbete</a></li>
           <li><a href="#kontakt" class="nav-link-accent">Kontakt</a></li>
         </ul>
@@ -381,6 +382,118 @@
             <p class="process-desc">Vi utvärderar, synliggör resultat och identifierar nästa steg.</p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- Prova på – Miniövning -->
+    <section class="section section-tinted" id="prova-pa" aria-labelledby="ovning-rubrik">
+      <div class="container">
+        <div class="split-editorial exercise-header">
+          <div class="split-label">
+            <p class="eyebrow">Prova på · Miniövning</p>
+            <h2 id="ovning-rubrik" class="section-title">Utforska ert nuläge på två minuter</h2>
+          </div>
+          <div class="split-body">
+            <p>
+              Varje utvecklingsarbete börjar med en fråga. Gör en kort reflektion utifrån ett område ni är nyfikna på och få en konkret reflektionsfråga att ta med till nästa arbetslagsmöte eller ledningsgrupp.
+            </p>
+          </div>
+        </div>
+
+        <div class="exercise-box" id="mini-ovning">
+          <div class="exercise-meta">
+            <span class="exercise-step-label" id="ovning-steg-text">Steg 1 av 3 · Välj fokusområde</span>
+            <button type="button" class="exercise-reset" id="ovning-reset" hidden>Börja om</button>
+          </div>
+
+          <!-- Steg 1: Välj område -->
+          <div class="exercise-stage" id="ovning-steg-1">
+            <h3 class="exercise-question">Vilket utvecklingsområde vill ni utforska?</h3>
+            <div class="exercise-options" role="group" aria-label="Välj utvecklingsområde">
+              <button type="button" class="exercise-option" data-area="0">
+                <span class="option-num">01</span>
+                <span>Pedagogisk utveckling och processledning</span>
+              </button>
+              <button type="button" class="exercise-option" data-area="1">
+                <span class="option-num">02</span>
+                <span>Ledarskap och organisationsutveckling</span>
+              </button>
+              <button type="button" class="exercise-option" data-area="2">
+                <span class="option-num">03</span>
+                <span>Språk, kommunikation och lärande</span>
+              </button>
+              <button type="button" class="exercise-option" data-area="3">
+                <span class="option-num">04</span>
+                <span>Musik och estetiska lärprocesser</span>
+              </button>
+              <button type="button" class="exercise-option" data-area="4">
+                <span class="option-num">05</span>
+                <span>Lärmiljöer, material och pedagogisk inspiration</span>
+              </button>
+              <button type="button" class="exercise-option" data-area="5">
+                <span class="option-num">06</span>
+                <span>Specialpedagogiskt stöd och utveckling</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Steg 2: Välj nuläge -->
+          <div class="exercise-stage" id="ovning-steg-2" hidden>
+            <p class="exercise-chosen-area" id="ovning-valt-omrade"></p>
+            <h3 class="exercise-question">Var befinner ni er just nu?</h3>
+            <div class="exercise-options exercise-options-stack" role="group" aria-label="Välj nuläge">
+              <button type="button" class="exercise-option" data-phase="utforska">
+                <span class="option-num">A</span>
+                <span>
+                  <strong>Vi vill börja utforska</strong>
+                  <small>Vi ser ett behov eller en möjlighet och vill få syn på vårt nuläge.</small>
+                </span>
+              </button>
+              <button type="button" class="exercise-option" data-phase="riktning">
+                <span class="option-num">B</span>
+                <span>
+                  <strong>Vi behöver gemensam riktning</strong>
+                  <small>Vi har tankar och vilja, men behöver formulera mål och en tydlig plan.</small>
+                </span>
+              </button>
+              <button type="button" class="exercise-option" data-phase="forankra">
+                <span class="option-num">C</span>
+                <span>
+                  <strong>Vi vill fördjupa och förankra</strong>
+                  <small>Vi är redan igång och vill att arbetssätten ska leva hållbart i vardagen.</small>
+                </span>
+              </button>
+            </div>
+            <button type="button" class="btn btn-text exercise-back" id="ovning-tillbaka">&larr; Byt område</button>
+          </div>
+
+          <!-- Steg 3: Reflektion & nästa steg -->
+          <div class="exercise-stage" id="ovning-steg-3" hidden aria-live="polite">
+            <p class="exercise-chosen-area" id="ovning-resultat-rubrik"></p>
+
+            <blockquote class="exercise-prompt">
+              <span class="exercise-label">Reflektionsfråga till nästa möte</span>
+              <p id="ovning-fraga"></p>
+            </blockquote>
+
+            <div class="exercise-result-grid">
+              <div>
+                <span class="exercise-label">Ett litet första steg i vardagen</span>
+                <p id="ovning-steg-vardag"></p>
+              </div>
+              <div>
+                <span class="exercise-label">Hur Spinora Nova kan stötta</span>
+                <p id="ovning-stod"></p>
+              </div>
+            </div>
+
+            <div class="exercise-actions">
+              <a href="#kontakt" class="btn btn-primary" id="ovning-ta-med">Ta med detta till ett samtal</a>
+              <button type="button" class="btn btn-text" id="ovning-kopiera">Kopiera reflektionsfrågan</button>
+            </div>
+            <p class="form-feedback" id="ovning-feedback" role="status" aria-live="polite"></p>
+          </div>
+        </div>
       </div>
     </section>
 

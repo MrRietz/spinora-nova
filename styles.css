@@ -540,6 +540,171 @@ p:last-child {
 }
 
 /* ==========================================================================
+   Prova på – Miniövning
+   ========================================================================== */
+.exercise-header {
+  margin-bottom: clamp(2.25rem, 4.5vw, 3.25rem);
+}
+
+.exercise-box {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  padding: clamp(1.75rem, 4vw, 3rem);
+}
+
+.exercise-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.75rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.exercise-step-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.exercise-reset {
+  background: none;
+  border: none;
+  border-bottom: 1px solid var(--border-strong);
+  padding: 0 0 1px;
+  font-family: var(--font-body);
+  font-size: 0.84rem;
+  color: var(--ink-muted);
+  cursor: pointer;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.exercise-reset:hover {
+  color: var(--forest);
+  border-bottom-color: var(--forest);
+}
+
+.exercise-chosen-area {
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+  margin-bottom: 0.5rem;
+}
+
+.exercise-question {
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  margin-bottom: 1.6rem;
+}
+
+.exercise-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.exercise-options-stack {
+  grid-template-columns: 1fr;
+}
+
+.exercise-option {
+  display: flex;
+  align-items: baseline;
+  gap: 0.9rem;
+  width: 100%;
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 0.94rem;
+  line-height: 1.5;
+  color: var(--ink);
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 1rem 1.2rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.exercise-option:hover {
+  border-color: var(--forest);
+  background-color: #fff;
+}
+
+.exercise-option strong {
+  display: block;
+  font-weight: 600;
+  color: var(--forest);
+  margin-bottom: 0.15rem;
+}
+
+.exercise-option small {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--ink-muted);
+}
+
+.option-num {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--terracotta);
+  flex-shrink: 0;
+  min-width: 1.5rem;
+}
+
+.exercise-back {
+  margin-top: 1.25rem;
+}
+
+.exercise-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 0.55rem;
+}
+
+.exercise-prompt {
+  margin: 0.75rem 0 2rem;
+  padding: 1.35rem 1.6rem;
+  background-color: var(--bg);
+  border-left: 2px solid var(--terracotta);
+}
+
+.exercise-prompt p {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-style: italic;
+  line-height: 1.4;
+  color: var(--forest);
+  margin-bottom: 0;
+}
+
+.exercise-result-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+  margin-bottom: 2rem;
+}
+
+.exercise-result-grid p {
+  font-size: 0.94rem;
+  color: var(--ink-muted);
+  margin-bottom: 0;
+}
+
+.exercise-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+/* ==========================================================================
    Samarbete och kompetens
    ========================================================================== */
 .collab-grid {
@@ -803,9 +968,11 @@ p:last-child {
 }
 
 @media (max-width: 600px) {
-  .process-grid {
+  .process-grid,
+  .exercise-options,
+  .exercise-result-grid {
     grid-template-columns: 1fr;
-    gap: 1.5rem;
+    gap: 1.25rem;
   }
 
   .service-summary {
