@@ -784,7 +784,16 @@ p:last-child {
 
 .collab-visual img {
   width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center 20%;
   border: 1px solid var(--border);
+}
+
+.portrait-caption {
+  margin-top: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
 }
 
 /* ==========================================================================
