@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spinora Nova – Pedagogiskt utvecklingshus</title>
+  <meta name="description" content="Spinora Nova är ett oberoende pedagogiskt utvecklingshus som erbjuder processledning, konsultstöd, utbildning och konceptutveckling för förskolor och andra pedagogiska verksamheter.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Spinora Nova – Pedagogiskt utvecklingshus">
+  <meta property="og:description" content="Utveckling tar form. Vi hjälper pedagogiska verksamheter att utvecklas, tänka nytt och omsätta idéer till hållbar förändring.">
+  <meta property="og:image" content="assets/spinora-nova-logo.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="sv_SE">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#innehall">Hoppa till innehåll</a>
+
+  <!-- Header -->
+  <header class="site-header" id="topp">
+    <div class="container header-inner">
+      <a class="brand" href="#topp" aria-label="Spinora Nova – Till toppen">
+        <img
+          src="assets/spinora-nova-emblem.png"
+          alt="Spinora Nova"
+          class="brand-emblem"
+          width="36"
+          height="36"
+        >
+        <span class="brand-name">SPINORA NOVA</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="huvudmeny"
+        aria-label="Öppna meny"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="site-nav" id="huvudmeny" aria-label="Huvudmeny">
+        <ul class="nav-list">
+          <li><a href="#om">Om oss</a></li>
+          <li><a href="#tjanster">Våra tjänster</a></li>
+          <li><a href="#arbetssatt">Arbetssätt</a></li>
+          <li><a href="#samarbete">Samarbete</a></li>
+          <li><a href="#kontakt" class="nav-link-accent">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="innehall">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-rubrik">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Pedagogiskt utvecklingshus</p>
+          <h1 id="hero-rubrik" class="hero-title">Spinora Nova</h1>
+          <p class="hero-tagline">Utveckling tar form.</p>
+          <p class="hero-lead">
+            Vi hjälper pedagogiska verksamheter att utvecklas, tänka nytt och omsätta idéer till hållbar förändring.
+          </p>
+          <div class="hero-actions">
+            <a href="#tjanster" class="btn btn-primary">Våra tjänster</a>
+            <a href="#kontakt" class="btn btn-text">Låt oss prata <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </div>
+
+        <div class="hero-emblem-wrap">
+          <img
+            src="assets/spinora-nova-emblem.png"
+            alt="Spinora Novas logotyp – ett stiliserat träd med rötter, grenar och en spiral i mitten"
+            class="hero-emblem"
+            width="360"
+            height="360"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- Intro / Om oss -->
+    <section class="section section-bordered" id="om" aria-labelledby="om-rubrik">
+      <div class="container split-editorial">
+        <div class="split-label">
+          <p class="eyebrow">Om Spinora Nova</p>
+          <h2 id="om-rubrik" class="section-title">Utveckling som sker tillsammans</h2>
+        </div>
+
+        <div class="split-body">
+          <p class="lead-paragraph">
+            Spinora Nova är ett oberoende pedagogiskt utvecklingshus som erbjuder processledning, konsultstöd, utbildning och konceptutveckling för förskolor och andra pedagogiska verksamheter.
+          </p>
+          <p>
+            Med pedagogisk kompetens, kreativitet och ett helhetsperspektiv hjälper vi organisationer att identifiera utvecklingsbehov, stärka det pedagogiska arbetet och skapa lärmiljöer där barns lärande, delaktighet och kommunikation står i centrum.
+          </p>
+          <p>
+            Vi tror på utveckling som sker tillsammans. Därför arbetar vi nära ledning och medarbetare – från de första frågorna och idéerna till genomförande, förankring och uppföljning. Vi erbjuder både längre utvecklingsuppdrag och riktade insatser utifrån verksamhetens behov.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Våra tjänster (Clean Editorial Accordion List) -->
+    <section class="section section-tinted" id="tjanster" aria-labelledby="tjanster-rubrik">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <p class="eyebrow">Våra tjänster</p>
+            <h2 id="tjanster-rubrik" class="section-title">Sex utvecklingsområden</h2>
+          </div>
+          <button type="button" class="toggle-all-btn" id="toggle-all-services" aria-expanded="false">
+            Visa alla detaljer
+          </button>
+        </div>
+
+        <div class="service-list">
+          <!-- 1 -->
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-num" aria-hidden="true">01</span>
+              <span class="service-heading-group">
+                <span class="service-name">Pedagogisk utveckling och processledning</span>
+                <span class="service-subtitle">Från nuläge till hållbar förändring.</span>
+              </span>
+              <span class="service-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="service-panel">
+              <p>
+                Verksamhetsutveckling kräver mer än goda idéer. Det behövs gemensam riktning, delaktighet och strukturer som gör det möjligt att omsätta kunskap i handling.
+              </p>
+              <p>
+                Spinora Nova erbjuder stöd i hela eller delar av verksamhetens utvecklingsarbete. Vi kan gå in som en extern processledare och tillsammans med ledning och arbetslag driva arbetet framåt.
+              </p>
+              <p class="list-lead">Vi erbjuder bland annat:</p>
+              <ul class="clean-list">
+                <li>Kartläggning och analys av verksamhetens utvecklingsbehov.</li>
+                <li>Stöd i att formulera mål, strategier och gemensamma riktningar.</li>
+                <li>Processledning av pedagogiska utvecklingsarbeten.</li>
+                <li>Handledning och kvalificerat samtalsstöd till arbetslag och ledningsgrupper.</li>
+                <li>Stöd i att utveckla arbetssätt, organisation och pedagogiska strukturer.</li>
+                <li>Dokumentation, utvärdering och uppföljning av utvecklingsprocesser.</li>
+              </ul>
+              <p class="service-note">
+                Uppdragen utformas efter verksamhetens förutsättningar och kan sträcka sig från en avgränsad insats till längre utvecklingsprocesser.
+              </p>
+              <a href="#kontakt" class="inline-link" data-service="Pedagogisk utveckling och processledning">
+                Förfrågan om detta område <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </details>
+
+          <!-- 2 -->
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-num" aria-hidden="true">02</span>
+              <span class="service-heading-group">
+                <span class="service-name">Ledarskap och organisationsutveckling</span>
+                <span class="service-subtitle">Stärk ledarskapet och skapa förutsättningar för utveckling.</span>
+              </span>
+              <span class="service-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="service-panel">
+              <p>
+                Ett hållbart pedagogiskt utvecklingsarbete behöver ett tydligt och närvarande ledarskap. Det handlar om att skapa samsyn, bygga tillit och ge medarbetare förutsättningar att ta ansvar och utvecklas tillsammans.
+              </p>
+              <p>
+                Vi erbjuder stöd till rektorer, ledningsgrupper och andra ledare som vill utveckla sitt pedagogiska ledarskap och stärka organisationens utvecklingsförmåga.
+              </p>
+              <p class="list-lead">Vi erbjuder bland annat:</p>
+              <ul class="clean-list">
+                <li>Kvalificerat samtalsstöd till chefer och pedagogiska ledare.</li>
+                <li>Utveckling av pedagogiska ledningsstrukturer.</li>
+                <li>Stöd i att leda förändrings- och utvecklingsprocesser.</li>
+                <li>Arbete med samarbete, ansvarsfördelning och gemensamma förhållningssätt.</li>
+                <li>Workshops för ledningsgrupper.</li>
+                <li>Stöd i att skapa en lärande och utvecklingsorienterad organisation.</li>
+              </ul>
+              <a href="#kontakt" class="inline-link" data-service="Ledarskap och organisationsutveckling">
+                Förfrågan om detta område <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </details>
+
+          <!-- 3 -->
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-num" aria-hidden="true">03</span>
+              <span class="service-heading-group">
+                <span class="service-name">Språk, kommunikation och lärande</span>
+                <span class="service-subtitle">Språk öppnar dörrar till delaktighet och lärande.</span>
+              </span>
+              <span class="service-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="service-panel">
+              <p>
+                Språk och kommunikation är grundläggande för barns möjligheter att förstå sin omvärld, uttrycka tankar och vara delaktiga i gemenskapen.
+              </p>
+              <p>
+                Vi erbjuder kompetensutveckling och verksamhetsnära stöd som stärker det språk- och kommunikationsfrämjande arbetet i pedagogiska verksamheter.
+              </p>
+              <p class="list-lead">Vi erbjuder bland annat:</p>
+              <ul class="clean-list">
+                <li>Språkutvecklande arbetssätt i förskolan.</li>
+                <li>Flerspråkighet som resurs i undervisningen.</li>
+                <li>Läsfrämjande arbete och litteraturens betydelse för barns lärande.</li>
+                <li>Kommunikation, samspel och barns delaktighet.</li>
+                <li>Tillgängliga och inkluderande lärmiljöer.</li>
+                <li>Specialpedagogiska perspektiv på språk och kommunikation.</li>
+              </ul>
+              <p class="service-note">
+                Insatserna kan genomföras som föreläsningar, workshops, handledning eller integrerade delar av längre utvecklingsprocesser.
+              </p>
+              <a href="#kontakt" class="inline-link" data-service="Språk, kommunikation och lärande">
+                Förfrågan om detta område <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </details>
+
+          <!-- 4 -->
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-num" aria-hidden="true">04</span>
+              <span class="service-heading-group">
+                <span class="service-name">Musik och estetiska lärprocesser</span>
+                <span class="service-subtitle">När kreativitet blir en väg till lärande.</span>
+              </span>
+              <span class="service-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="service-panel">
+              <p>
+                Musik, skapande och estetiska uttrycksformer öppnar nya vägar till kommunikation, utforskande och lärande. De kan stärka barns delaktighet och skapa möjligheter för fler barn att uttrycka sig och utvecklas.
+              </p>
+              <p>
+                Spinora Nova erbjuder inspiration, kompetensutveckling och stöd i att utveckla estetiska lärprocesser som en naturlig del av den pedagogiska verksamheten.
+              </p>
+              <p class="list-lead">Vi erbjuder bland annat:</p>
+              <ul class="clean-list">
+                <li>Musik som pedagogiskt verktyg.</li>
+                <li>Musik och språk i samspel.</li>
+                <li>Musik, matematik och andra ämnesöverskridande arbetssätt.</li>
+                <li>Kreativa och estetiska lärprocesser.</li>
+                <li>Konceptutveckling inom musik och pedagogik.</li>
+                <li>Workshops och utbildningsdagar för pedagoger.</li>
+              </ul>
+              <p class="service-note">
+                Vi vill bidra till att musik och skapande blir mer än enstaka aktiviteter – de ska kunna bli en levande del av verksamhetens pedagogiska arbete.
+              </p>
+              <a href="#kontakt" class="inline-link" data-service="Musik och estetiska lärprocesser">
+                Förfrågan om detta område <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </details>
+
+          <!-- 5 -->
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-num" aria-hidden="true">05</span>
+              <span class="service-heading-group">
+                <span class="service-name">Lärmiljöer, material och pedagogisk inspiration</span>
+                <span class="service-subtitle">Miljöer som väcker nyfikenhet och möjliggör lärande.</span>
+              </span>
+              <span class="service-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="service-panel">
+              <p>
+                Rum, material och miljöer påverkar hur barn möts, utforskar, kommunicerar och lär. Genomtänkta lärmiljöer kan skapa nya möjligheter till självständighet, kreativitet och delaktighet.
+              </p>
+              <p>
+                Vi erbjuder stöd i att analysera, utveckla och skapa inspirerande och tillgängliga lärmiljöer med utgångspunkt i verksamhetens pedagogiska idé och barnens behov.
+              </p>
+              <p class="list-lead">Vi erbjuder bland annat:</p>
+              <ul class="clean-list">
+                <li>Analys och utveckling av inne- och utemiljöer.</li>
+                <li>Pedagogisk översyn av material och lärmiljöer.</li>
+                <li>Stöd i att skapa tillgängliga och inkluderande miljöer.</li>
+                <li>Ateljéer och kreativa miljöer.</li>
+                <li>Inspiration kring material, organisation och pedagogiska möjligheter.</li>
+                <li>Workshops med fokus på miljö och material som en del av undervisningen.</li>
+              </ul>
+              <a href="#kontakt" class="inline-link" data-service="Lärmiljöer, material och pedagogisk inspiration">
+                Förfrågan om detta område <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </details>
+
+          <!-- 6 -->
+          <details class="service-item">
+            <summary class="service-summary">
+              <span class="service-num" aria-hidden="true">06</span>
+              <span class="service-heading-group">
+                <span class="service-name">Specialpedagogiskt stöd och utveckling</span>
+                <span class="service-subtitle">Skapa förutsättningar för varje barns lärande, utveckling och delaktighet.</span>
+              </span>
+              <span class="service-plus" aria-hidden="true"></span>
+            </summary>
+            <div class="service-panel">
+              <p>
+                Ett tillgängligt och inkluderande lärande börjar med att förstå barns olika förutsättningar och behov. Genom ett specialpedagogiskt perspektiv kan vi utveckla både det förebyggande och främjande arbetet och stärka verksamhetens förmåga att möta alla barn.
+              </p>
+              <p>
+                Spinora Nova erbjuder specialpedagogiska konsultuppdrag och kvalificerat stöd till förskolor och andra pedagogiska verksamheter. Uppdragen kan riktas till ledning, arbetslag eller enskilda pedagogiska sammanhang.
+              </p>
+              <p class="list-lead">Vi erbjuder bland annat:</p>
+              <ul class="clean-list">
+                <li>Specialpedagogisk konsultation och handledning till arbetslag och pedagoger.</li>
+                <li>Observationer och pedagogiska kartläggningar av lärmiljöer och verksamhetens arbetssätt.</li>
+                <li>Analys av barns förutsättningar för lärande, kommunikation och delaktighet.</li>
+                <li>Stöd i att utforma tillgängliga och inkluderande lärmiljöer.</li>
+                <li>Rådgivning kring extra anpassningar och särskilt stöd i förskolans pedagogiska arbete.</li>
+                <li>Stöd i att utveckla förebyggande och främjande specialpedagogiska arbetssätt.</li>
+                <li>Samverkan med rektorer, arbetslag och vårdnadshavare utifrån uppdragets innehåll.</li>
+                <li>Kompetensutveckling inom specialpedagogik, språk, kommunikation och inkludering.</li>
+              </ul>
+              <p class="service-note">
+                Uppdragen kan vara tillfälliga eller återkommande och utformas utifrån verksamhetens behov. Det kan handla om en avgränsad konsultation, regelbundet specialpedagogiskt stöd eller ett mer omfattande utvecklingsarbete. Vårt fokus är att stärka verksamhetens förmåga att skapa förutsättningar för alla barns lärande och delaktighet.
+              </p>
+              <p class="service-note">
+                Vi erbjuder både längre processer och kortare, riktade insatser. Uppdragets omfattning och innehåll formas i dialog med kunden.
+              </p>
+              <a href="#kontakt" class="inline-link" data-service="Specialpedagogiskt stöd och utveckling">
+                Förfrågan om detta område <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Våra arbetssätt -->
+    <section class="section" id="arbetssatt" aria-labelledby="arbetssatt-rubrik">
+      <div class="container">
+        <div class="split-editorial process-intro">
+          <div class="split-label">
+            <p class="eyebrow">Våra arbetssätt</p>
+            <h2 id="arbetssatt-rubrik" class="section-title">Utveckling som gör skillnad på riktigt</h2>
+          </div>
+          <div class="split-body">
+            <p>
+              Vi tror inte på färdiga lösningar som passar alla. Varje verksamhet har sina förutsättningar, sin kultur och sina utvecklingsbehov. Därför utgår våra uppdrag från en gemensam undersökning av nuläget och en tydlig bild av vart verksamheten vill.
+            </p>
+          </div>
+        </div>
+
+        <ol class="process-grid" aria-label="Våra uppdrag kan innehålla">
+          <li class="process-item">
+            <span class="process-num" aria-hidden="true">01</span>
+            <h3 class="process-title">Utforska</h3>
+            <p class="process-desc">Vi undersöker verksamhetens nuläge, behov och möjligheter.</p>
+          </li>
+          <li class="process-item">
+            <span class="process-num" aria-hidden="true">02</span>
+            <h3 class="process-title">Skapa riktning</h3>
+            <p class="process-desc">Vi formulerar gemensamma mål och en tydlig utvecklingsplan.</p>
+          </li>
+          <li class="process-item">
+            <span class="process-num" aria-hidden="true">03</span>
+            <h3 class="process-title">Utveckla</h3>
+            <p class="process-desc">Vi leder arbetet genom dialog, workshops, handledning och praktiskt utforskande.</p>
+          </li>
+          <li class="process-item">
+            <span class="process-num" aria-hidden="true">04</span>
+            <h3 class="process-title">Förankra</h3>
+            <p class="process-desc">Vi hjälper verksamheten att omsätta nya kunskaper och arbetssätt i vardagen.</p>
+          </li>
+          <li class="process-item">
+            <span class="process-num" aria-hidden="true">05</span>
+            <h3 class="process-title">Följa upp</h3>
+            <p class="process-desc">Vi utvärderar, synliggör resultat och identifierar nästa steg.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Samarbete och kompetens -->
+    <section class="section section-bordered" id="samarbete" aria-labelledby="samarbete-rubrik">
+      <div class="container collab-grid">
+        <div class="collab-copy">
+          <p class="eyebrow">Samarbete och kompetens</p>
+          <h2 id="samarbete-rubrik" class="section-title">Ett utvecklingshus med bredd och djup</h2>
+          <p>
+            Spinora Nova är ett utvecklingshus med ambitionen att samla och samverka med olika kompetenser. Genom samarbeten med andra konsulter, utbildare och specialister kan vi skapa uppdrag med en bredd och ett djup som möter verksamheternas behov.
+          </p>
+          <p>
+            Vi vill bygga nätverk, utveckla nya idéer och skapa sammanhang där olika perspektiv bidrar till gemensam utveckling.
+          </p>
+          <p class="founder-line">
+            Grundare &amp; kontaktperson: <strong>Maria Rundqvist Visser</strong>
+          </p>
+        </div>
+
+        <figure class="collab-visual">
+          <img
+            src="assets/spinora-nova-logo.jpg"
+            alt="Spinora Nova – Utveckling tar form"
+            width="768"
+            height="1024"
+            loading="lazy"
+          >
+        </figure>
+      </div>
+    </section>
+
+    <!-- Kontakt -->
+    <section class="section contact-section" id="kontakt" aria-labelledby="kontakt-rubrik">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow">Kontakt</p>
+          <h2 id="kontakt-rubrik" class="section-title">Låt oss utvecklas tillsammans</h2>
+          <p class="contact-lead">
+            Har er verksamhet ett utvecklingsområde ni vill utforska? Behöver ni stöd i att leda en förändringsprocess, stärka det pedagogiska arbetet eller skapa ny inspiration?
+          </p>
+          <p>
+            Vi börjar gärna med ett samtal om era behov och möjligheter.
+          </p>
+
+          <!-- UPPDATERA KONTAKTUPPGIFTER HÄR (e-postadress och telefonnummer) -->
+          <dl class="contact-meta">
+            <div>
+              <dt>Kontaktperson</dt>
+              <dd>Maria Rundqvist Visser</dd>
+            </div>
+            <div>
+              <dt>E-post</dt>
+              <dd><a href="mailto:maria@spinoranova.se" id="contact-email-link">maria@spinoranova.se</a></dd>
+            </div>
+            <div>
+              <dt>Telefon</dt>
+              <dd><a href="tel:+46700000000">070-000 00 00</a></dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="kontaktformular" novalidate>
+          <div class="form-field">
+            <label for="f-namn">Namn</label>
+            <input type="text" id="f-namn" name="namn" autocomplete="name" required>
+          </div>
+
+          <div class="form-field">
+            <label for="f-verksamhet">Verksamhet / Organisation</label>
+            <input type="text" id="f-verksamhet" name="verksamhet" autocomplete="organization">
+          </div>
+
+          <div class="form-field">
+            <label for="f-omrade">Utvecklingsområde</label>
+            <select id="f-omrade" name="omrade">
+              <option value="Allmän förfrågan">Välj område (valfritt)</option>
+              <option value="Pedagogisk utveckling och processledning">1. Pedagogisk utveckling och processledning</option>
+              <option value="Ledarskap och organisationsutveckling">2. Ledarskap och organisationsutveckling</option>
+              <option value="Språk, kommunikation och lärande">3. Språk, kommunikation och lärande</option>
+              <option value="Musik och estetiska lärprocesser">4. Musik och estetiska lärprocesser</option>
+              <option value="Lärmiljöer, material och pedagogisk inspiration">5. Lärmiljöer, material och pedagogisk inspiration</option>
+              <option value="Specialpedagogiskt stöd och utveckling">6. Specialpedagogiskt stöd och utveckling</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="f-meddelande">Meddelande</label>
+            <textarea id="f-meddelande" name="meddelande" rows="4" placeholder="Berätta kort om era behov eller frågor..." required></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary">Skicka förfrågan</button>
+            <button type="button" class="btn btn-text" id="kopiera-knapp">Kopiera text</button>
+          </div>
+
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <span class="footer-brand">Spinora Nova</span>
+        <span class="footer-sep" aria-hidden="true">–</span>
+        <span class="footer-tagline">utveckling tar form.</span>
+      </div>
+      <p class="footer-right">
+        Maria Rundqvist Visser &middot; &copy; <span id="copyright-year">2026</span> Spinora Nova
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
